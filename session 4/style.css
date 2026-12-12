@@ -1,0 +1,161 @@
+*
+{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+
+
+}
+
+body
+{
+background-color: azure;
+
+}
+
+label
+{
+    margin-right: 350px;
+    
+    display:block;
+    font-weight: bolder;
+    margin-bottom: 8px;
+
+    
+}
+.n2
+{
+margin-bottom:18px;
+margin-top: 20px;
+
+}
+.password-box
+{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width:31%;
+    margin-left: 470px;
+}
+.password-box input
+{
+    flex:1;
+    width:30%;
+    height: 40px;
+    
+    border-radius: 6px;
+}
+.password-box button{
+    flex-shrink: 0;
+    padding: 12px   15px;
+    cursor: pointer;
+}
+.or
+{
+    text-align: center;
+    font-size: 13px;
+    margin: 18px 0;
+}
+.google-button
+{
+   text-align: center;
+   
+}
+.sign-up
+{
+    text-align: center;
+    padding: 20px;
+}
+footer{
+    text-align: center;
+    margin-top: 70px;
+    
+
+}
+form
+{
+    text-align: center;
+}
+button{
+    color: black;
+    background-color: white;
+     border-radius: 6px;
+      text-align: center;
+       width:30%;
+       height: 40px;
+    
+}
+button[type=submit]
+{
+    background-color: black;
+    color: white;
+}
+button[type=button]
+{
+    background-color: white;
+    color: black;
+    font-weight: bolder;
+}
+input[type=email]
+{
+     width:30%;
+       height: 40px;
+        border-radius: 6px;
+        
+}
+
+h2
+{
+    font-weight: bolder;
+}
+p
+{
+ font: weight 50px;   
+    
+}
+img
+{
+    width: 4%;
+}
+input::placeholder
+{
+    text-align: center;
+}
+#passerror
+{
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    font-weight: bolder;
+}
+#emailerror
+{
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    font-weight: bolder;
+}
+.success
+{
+    color: green;
+    font-size: 14px;
+    margin-top: 5px;
+    font-weight: bolder;
+    text-align: center;
+}
+.error
+{
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    text-align: center;
+    font-weight: bolder;
+}
+#togglePassword
+{
+    padding: 0 10px;
+    border: none;
+    background: #ddd;
+    border-radius: 5px;
+    font-size: 12px;
+}

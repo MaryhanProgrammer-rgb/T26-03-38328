@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        
+
+        <main>
+          
+             <form  id="login" action="reg.php" method="POST">
+                <h2>Welcome Back!</h2>
+                <p>Sign in to manage your tasks and stay organized.</p>
+                <div class="n2">
+
+                    <label>Email</label>
+                        <input type="email" id="email" placeholder="Enter your email address" name="email">
+                       
+
+                    
+                </div>
+                 <small id="emailerror"></small>
+
+                    <div class="n2">
+
+                    <label>Password</label>
+                    <div class="password-box">
+                    
+                        <input type="password" 
+                        id="password"
+                         placeholder="Enter your password" name="pass">
+                        <button type="button" id="togglePassword" style="width: 50px;">Show</button>
+                        </div>
+                        
+                        
+                    
+                </div>
+                <small id="passerror"></small>
+                <br>
+                <button type="submit">Login</button>
+                </form>
+                <div class="or">Or</div>
+                <div class="google-button">
+                <button type="button">
+                    <img src="download.png"> continue  with Google</button>
+                </div>
+
+                <div class="sign-up">
+                Don't have an account? Sign up
+                </div>
+                <div class="messag">
+                    <p id="message"></p>
+                </div>
+              
+                
+
+             
+        </main>
+        <footer>&copy 2026 StudyFlow. All rights reserved</footer>
+        
+        <!--script src="active.js"></script-->
+    </body>
+</html>
